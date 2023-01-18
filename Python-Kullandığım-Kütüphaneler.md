@@ -19,6 +19,6 @@ SQL işlemleri yapılacak ise, bu kütüphaneyi kullanıyorum.
 
 import query
 `pip install SQLAlchemy`
-'pip install pyodbc'
+`pip install pyodbc`
 
 
