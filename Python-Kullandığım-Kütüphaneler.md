@@ -21,4 +21,9 @@ import query
 `pip install SQLAlchemy`
 `pip install pyodbc`
 
+## **Pywhatkit**
 
+Bu paket ile whatsapptan mesaj gönderimi mümkün hale gelmektedir.
+
+import query
+`pip install pywhatkit`
